@@ -2,12 +2,15 @@
 
 **AIOForge (AIOF)** is a lightweight Windows audio management tool focused on granular control of audio devices, application audio, and configurable automation.
 
-It brings device management, per-application audio controls, profiles, DSP processing, and command-based hotkeys together in one compact application.
+It brings device management, per-application audio controls, profiles, DSP processing (EQ, dynamics and VST3 plugins), command-based hotkeys, modern flyouts and remote control together in one compact application.
+
+> **Full documentation:** every feature below is explained step by step in the [**user manual**](https://aiof.patched.cc/wiki.html). Current version: **V0.36.0**.
 
 AIOF_VX.XX.XX.zip -> Build for windows 10 and newer  
 AIOF_X.XX.XX.LEGACY.zip -> Build for windows XP and newer  |  ***SOON***
 
 🌐 **Website:** https://aiof.patched.cc  
+📖 **User manual (Wiki):** https://aiof.patched.cc/wiki.html  
 📦 **Downloads:** https://github.com/sirpatch/AIOForge/releases/  
 ⚙️ **PLUGIN SDK / KIT** https://github.com/sirpatch/AIOForge/releases/download/V0.34.2/AIOF-PluginSDK-1.1.0.zip
 
@@ -61,7 +64,33 @@ Available command groups include:
 
 ### Profiles
 
-AIOForge supports applying and cycling through audio profiles. Profiles can also be invoked from command-based hotkeys.
+A profile is a snapshot of your setup that can be applied with one click, from the tray menu, a hotkey or the command line.
+
+- Choose what a profile applies: default devices, volumes and mute, per-app rules (volume, mute, output), formats, speaker layouts, exclusive mode and enhancements, and device enable state.
+- Per-app rules also apply to apps that start later.
+- **Auto-switch rules** apply a profile when an app starts playing audio, or when a device is connected or disconnected.
+- DSP settings are not part of profiles; switch them with the EQ hotkey steps.
+
+### Command line
+
+Give a hotkey a command name, then run its steps from a terminal, script, Stream Deck or Task Scheduler:
+
+```
+AIOF.exe --list_exec
+AIOF.exe --exec movie_mode
+```
+
+`--exec` needs AIOForge to be running, returns an exit code and does not need administrator rights.
+
+### Modern Flyouts
+
+An optional replacement for the Windows volume popup, themed like AIOForge. Shows volume, microphone, lock keys, output switches, hotkey and profile toasts, and a **now-playing** card (track, artist, progress, album art). Position, size, animation, monitor and opacity are adjustable. Off by default.
+
+### Remote management
+
+- **Network monitor:** a read-only live view of devices, apps and meters in any browser (no login; trusted networks only).
+- **Remote management:** control devices, apps, profiles and EQ presets through a password-protected **HTTPS** API or built-in web interface (self-signed certificate).
+- **Mobile pairing:** pair phones with a one-time 6-digit code; devices can be renamed, revoked and forgotten.
 
 ### Device and driver information
 
@@ -89,7 +118,7 @@ AIOForge features a configurable multi-band equalizer supporting up to **32 freq
 
 Features include:
 
-- Application-level EQ.
+- Application-level EQ (needs Windows 10 21H2 or Windows 11 for per-app capture).
 - Device-level EQ.
 - Custom user-created presets.
 - Preset creation and management.
@@ -102,8 +131,8 @@ Features include:
 
 | Parameter | Range / Options | NOTICES |
 |---|---|---|
-| Frequency | 20 Hz – 20 kHz | Only GUI limits |
-| Gain | -18 dB to +18 dB | Only GUI limits |
+| Frequency | 20 Hz – 20 kHz | GUI limit; typed values up to 10 Hz – 22 kHz are accepted |
+| Gain | -18 dB to +18 dB | GUI limit; typed values up to ±24 dB are accepted |
 | Filter Type | Configurable | - |
 | Q Factor | Configurable | - |
 
@@ -183,6 +212,10 @@ supports playing one audio stream across many decices at once.
 
 WARNING: audio quality may be lower and/or vary between devices.
 
+### VST3 plugins
+
+**Experimental · since V0.36.0.** Add third-party VST3 effects to a DSP insert. Plugins run in a separate `AIOFVstHost.exe` process, so a misbehaving plugin cannot take AIOForge down. See the [VST3 page of the manual](https://aiof.patched.cc/wiki.html#dsp-vst-plugins).
+
 ### Hotkey Integration
 
 DSP presets integrate with AIOForge's command-based hotkey system.
@@ -205,7 +238,7 @@ The DSP engine is under active development. Additional filters, effects, and aud
 
 <img width="1980" alt="mods" src="https://github.com/user-attachments/assets/68a704d7-96ad-4adf-99be-1159ab70f906" />
 
-AIOForge supports a plugin system with a Plugin SDK. The latest release includes an update to the SDK and compatibility fixes for launching the application with the latest plugin SDK.
+AIOForge supports a plugin system with a Plugin SDK for skins, themes, visualizers and tools. Unsigned community plugins run in a sandbox; signed plugins run with full trust. Only install plugins from sources you trust. The latest release includes an update to the SDK and compatibility fixes for launching the application with the latest plugin SDK.
 
 See the [project website](https://aiof.patched.cc/modules) for plugin and module information.
 
@@ -215,7 +248,7 @@ See the [project website](https://aiof.patched.cc/modules) for plugin and module
 
 AIOForge is expanding beyond the desktop with a companion mobile application designed to provide remote access to AIOForge functionality.
 
-The mobile app aims to make managing your audio setup more convenient, allowing you to interact with AIOForge without having to sit at your PC.
+The mobile app aims to make managing your audio setup more convenient, allowing you to interact with AIOForge without having to sit at your PC. The PC side (remote management and one-time-code pairing) is already built into AIOForge; see [Remote & Mobile](https://aiof.patched.cc/wiki.html#remote-and-mobile).
 
 <img width="512" alt="OUT-MOBILE" src="https://github.com/user-attachments/assets/ce03556b-f137-430d-80b9-c04b90b5046b" />
 <img width="512" alt="APPS-MOBILE" src="https://github.com/user-attachments/assets/8f55f553-81c3-4eca-ab2c-fbc81810229b" />
@@ -240,13 +273,13 @@ The following figures are **user-observed measurements**, not official benchmark
 
 | Metric | Observed usage | NOTICES |
 |---|---|---|
-| Application size | Less than 2 MB | 1139858 bytes |
+| Application size | Less than 2 MB | V0.36.0 package: 1,707,358 bytes unpacked (all files) |
 | CPU idle | 0–0.4% | - |
 | CPU peak | ~4% | - |
 | RAM idle | 2–55 MB | Depends on GC and tool usage |
 | RAM peak | ~55 MB | - |
 
-<sub>Measurements reported on AIOForge V0.34.1 They should be treated as examples, not performance guarantees for every version or system.</sub>
+<sub>Measurements reported on AIOForge V0.34.1; the size row is for V0.36.0. They should be treated as examples, not performance guarantees for every version or system.</sub>
 
 ---
 
@@ -255,13 +288,15 @@ The following figures are **user-observed measurements**, not official benchmark
 The following items should not be considered working features unless a future release explicitly announces them:
 
 - Optional per-input EQ.
-- Media playback controls such as play, pause, next, and previous.
+- Media playback controls such as play, pause, next, and previous. (The Modern Flyouts can already *display* what is playing, but cannot control it.)
 
 ---
 
 ## Configuration and updates
 
-- Application configuration files are stored in the `cfg` directory under the AIOForge root directory.
+- Application configuration files are stored in the `cfg` directory under the AIOForge root directory. The log is `AIOF.log` next to `AIOF.exe`.
+- Keep all files from the release zip together (`AIOF.exe`, `AIOFVstHost.exe`, `RtkHelper.exe`, `AIOFMediaHelper`).
+- AIOForge asks for administrator rights at start; the command line does not.
 - AIOForge includes an automatic updater. See the [GitHub releases page](https://github.com/sirpatch/AIOForge/releases/) for release-specific changes.
 
 ---
