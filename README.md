@@ -10,7 +10,7 @@ AIOF_VX.XX.XX.zip -> Build for windows 10 and newer
 AIOF_X.XX.XX.LEGACY.zip -> Build for windows XP and newer  |  ***SOON***
 
 🌐 **Website:** https://aiof.patched.cc  
-📖 **User manual (Wiki):** https://aiof.patched.cc/wiki.html  
+📖 **User manual (Wiki):** https://aiof.patched.cc/wiki  
 📦 **Downloads:** https://github.com/sirpatch/AIOForge/releases/  
 ⚙️ **PLUGIN SDK / KIT** https://github.com/sirpatch/AIOForge/releases/download/V0.34.2/AIOF-PluginSDK-1.1.0.zip
 
