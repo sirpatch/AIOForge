@@ -1,7 +1,6 @@
 Copyright (c) 2026 AIOForge
 
 
-
 This software is provided as a compiled, portable binary only.
 It is designed to run directly from any storage medium without installation, including (but not limited to) USB drives, hard drives, optical media, or other removable storage devices.
 
@@ -18,11 +17,8 @@ Permission is granted to:
 Restrictions:
 
 - Except to the extent expressly permitted by applicable mandatory law, you may not reverse engineer, decompile, or disassemble the software
-
 - You may not modify, alter, patch, or create derivative versions of the software
-
 - You may not redistribute modified versions of the software
-
 - You may not sublicense, resell, rent, or repackage the software
 
 
@@ -39,7 +35,6 @@ In no event shall the author or copyright holder be liable for any claim, damage
 Third-Party Trademarks:
 
 AIOForge is an independent, unofficial tool and is not affiliated with, endorsed by, or sponsored by Realtek Semiconductor Corp. or any other third-party hardware or software vendor. All third-party product names, logos, and trademarks are the property of their respective owners and are used solely to indicate compatibility.
-
 
 
 All rights reserved.
