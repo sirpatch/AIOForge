@@ -313,9 +313,9 @@ For the latest changes, consult the [release notes](https://github.com/sirpatch/
 
 The following hardware was listed in earlier project testing notes:
 
-| Codec | Reported status |
-|---|---|
-| Realtek ALC897 | Working |
-| Conexant CX20590 | May lack retask support |
+| Codec | Reported status | Driver |
+|---|---|---|
+| ALC897 | Full | 6.0.9373.1 + 6.0.9231.1 |
+| ALC892 | Full | 6.0.10007.1 |
 
 These results are not a guarantee of identical behavior on every system using the same codec; driver versions and system configuration can affect compatibility.
