@@ -34,7 +34,7 @@ There is no usage for *.txt* and *txt.sig* files on client-side.
 [Equalizer](#equalizer)  
 [DSP Routing](#dsp-routing)  
 [Hotkey Integration](#hotkey-integration)  
-[Mobile app](#-mobile-app--remote-management)
+[Mobile app](#-mobile-app--remote-management)  
 [Compatibility notes](#compatibility-notes)
 
 ---
