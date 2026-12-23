@@ -21,6 +21,22 @@ There is no usage for *.txt* and *txt.sig* files on client-side.
 
 ---
 
+## Resource usage
+
+The following figures are **user-observed measurements**, not official benchmarks. Actual usage can vary depending on the system, audio devices, drivers, and workload.
+
+| Metric | Observed usage | NOTICES |
+|---|---|---|
+| Application size | ~ 1.70 MB | V0.36.0 package: 1,707,358 bytes unpacked (all files) |
+| CPU idle | 0–0.4% | - |
+| CPU peak | ~4% | - |
+| RAM idle | 2–55 MB | Depends on GC and tool usage |
+| RAM peak | ~55 MB | - |
+
+<sub>Measurements reported on AIOForge V0.34.1; the size row is for V0.36.0. They should be treated as examples, not performance guarantees for every version or system.</sub>
+
+---
+
 ## Features
 
 ### Audio device management
@@ -264,22 +280,6 @@ The mobile app aims to make managing your audio setup more convenient, allowing 
 ### Jack retasking
 
 Jack detection and retasking are experimental and hardware-dependent. Detection may be inconsistent, and changing a jack's function is not reliable across codecs and drivers. Treat this functionality as experimental rather than a generally supported feature.
-
----
-
-## Resource usage
-
-The following figures are **user-observed measurements**, not official benchmarks. Actual usage can vary depending on the system, audio devices, drivers, and workload.
-
-| Metric | Observed usage | NOTICES |
-|---|---|---|
-| Application size | Less than 2 MB | V0.36.0 package: 1,707,358 bytes unpacked (all files) |
-| CPU idle | 0–0.4% | - |
-| CPU peak | ~4% | - |
-| RAM idle | 2–55 MB | Depends on GC and tool usage |
-| RAM peak | ~55 MB | - |
-
-<sub>Measurements reported on AIOForge V0.34.1; the size row is for V0.36.0. They should be treated as examples, not performance guarantees for every version or system.</sub>
 
 ---
 
