@@ -21,6 +21,13 @@ There is no usage for *.txt* and *txt.sig* files on client-side.
 
 ---
 
+[Resource usage](#resource-usage)  
+[Audio device management](#audio-device-management)  
+[Per-application audio control](#per-application-audio-control)  
+[Command-based hotkeys](#command-based-hotkeys)
+
+---
+
 ## Resource usage
 
 The following figures are **user-observed measurements**, not official benchmarks. Actual usage can vary depending on the system, audio devices, drivers, and workload.
