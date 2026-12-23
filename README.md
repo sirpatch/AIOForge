@@ -24,7 +24,18 @@ There is no usage for *.txt* and *txt.sig* files on client-side.
 [Resource usage](#resource-usage)  
 [Audio device management](#audio-device-management)  
 [Per-application audio control](#per-application-audio-control)  
-[Command-based hotkeys](#command-based-hotkeys)
+[Command-based hotkeys](#command-based-hotkeys)  
+[Profiles](#profiles)  
+[Command line](#command-line)  
+[Flyouts](#flyouts)  
+[Remote management](#remote-management)  
+[Device and driver information](#device-and-driver-information)  
+[DSP Engine](#dsp-engine)  
+[Equalizer](#equalizer)  
+[DSP Routing](#dsp-routing)  
+[Hotkey Integration](#hotkey-integration)  
+[Mobile app](#-mobile-app--remote-management)
+[Compatibility notes](#compatibility-notes)
 
 ---
 
@@ -105,7 +116,7 @@ AIOF.exe --exec movie_mode
 
 `--exec` needs AIOForge to be running, returns an exit code and does not need administrator rights.
 
-### Modern Flyouts
+### Flyouts
 
 An optional replacement for the Windows volume popup, themed like AIOForge. Shows volume, microphone, lock keys, output switches, hotkey and profile toasts, and a **now-playing** card (track, artist, progress, album art). Position, size, animation, monitor and opacity are adjustable. Off by default.
 
@@ -294,8 +305,7 @@ Jack detection and retasking are experimental and hardware-dependent. Detection 
 
 The following items should not be considered working features unless a future release explicitly announces them:
 
-- Optional per-input EQ.
-- Media playback controls such as play, pause, next, and previous. (The Modern Flyouts can already *display* what is playing, but cannot control it.)
+- Media playback controls such as play, pause, next, and previous. (currently mobile app only - play/pause/next/previous) (Flyouts can already *display* what is playing, but cannot control it.)
 
 ---
 
