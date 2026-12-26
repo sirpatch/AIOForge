@@ -21,6 +21,11 @@ There is no usage for *.txt* and *txt.sig* files on client-side.
 
 ---
 
+[![Downloads](https://img.shields.io/github/downloads/sirpatch/AIOForge/total.svg)](https://github.com/sirpatch/AIOForge/releases)
+
+
+---
+
 [Resource usage](#resource-usage)  
 [Audio device management](#audio-device-management)  
 [Per-application audio control](#per-application-audio-control)  
