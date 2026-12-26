@@ -22,11 +22,7 @@ There is no usage for *.txt* and *txt.sig* files on client-side.
 ---
 
 [![Total downloads](https://img.shields.io/github/downloads/sirpatch/AIOForge/total.svg)](https://github.com/sirpatch/AIOForge/releases)  
-[![Latest Release Downloads](https://img.shields.io/github/downloads/sirpatch/AIOForge/latest/total.svg)](https://github.com/sirpatch/AIOForge/releases/latest)
 [![GitHub stars](https://img.shields.io/github/stars/sirpatch/AIOForge?style=for-the-badge)](https://github.com/sirpatch/AIOForge/stargazers)
-[![Latest Release](https://img.shields.io/github/v/release/sirpatch/AIOForge?style=for-the-badge)](https://github.com/sirpatch/AIOForge/releases)
-[![License](https://img.shields.io/github/license/sirpatch/AIOForge?style=for-the-badge)](https://github.com/sirpatch/AIOForge/blob/main/LICENSE)
-
 
 ---
 
